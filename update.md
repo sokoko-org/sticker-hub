@@ -44,9 +44,7 @@ ref: `https://www.coolapk1s.com/feed/71586575`
 
 `https://api.xiaoheihe.cn/bbs/app/api/emojis/list` 带签名
 
-ref: `https://www.xiaoheihe.cn/app/bbs/link/175736343?link_id=175736343`
-
-`emoji_version`:`474c311ccd1c6c2cdfa3ab7cb79323ae`
+`emoji_version`:`3dacd272e0d87e2cc01247ed13653368`
 
 ## tieba
 
